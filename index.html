@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Коммерческое предложение Марии Шевчун по обновлению айдентики Московского спортивного клуба.">
+<title>МСК × Мария Шевчун — коммерческое предложение</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js" defer></script>
+</head>
+<body>
+<header class="wrap mast">
+  <a class="wordmark" href="#packages">МСК <span>×</span> Мария Шевчун</a>
+  <a href="https://bossmaria.github.io/MariaShevPortfolio/index.html">Портфолио ↗</a>
+</header>
+<main class="wrap" id="packages">
+  <section class="panel pricing" aria-labelledby="packages-title">
+    <div class="pricing-head proposal-hero">
+      <div>
+        <h1 id="packages-title">Коммерческое предложение</h1>
+        <p>Красно-белая форма уже узнаваема. Сохраним её палитру, обновим логотип и разработаем дизайн для одного предмета. Затем адаптируем его для остальной экипировки.</p>
+        <a class="button copy" href="#configurator">Подобрать комплект ↓</a>
+      </div>
+      <figure>
+        <div class="hero-photos">
+          <img src="./club-kit.jpg" alt="Действующая красно-белая форма МСК спереди">
+          <img src="./club-kit-back.jpg" alt="Действующая красно-белая форма МСК со спины">
+        </div>
+        <figcaption>Форма МСК сейчас</figcaption>
+      </figure>
+    </div>
+    <form id="configurator" class="configuration">
+      <div class="options">
+        <section class="option-group base" aria-labelledby="base-title">
+          <div class="row"><h2 id="base-title">Базовый комплект</h2><strong>25 000 ₽</strong></div>
+          <p>Рестайлинг логотипа и разработка дизайна велоформы на одном предмете.</p>
+        </section>
+        <fieldset class="option-group apparel">
+          <legend>Предметы велоформы</legend>
+          <p class="kit-note">Один предмет входит в базу. Каждый следующий — 3 000 ₽ за адаптацию утверждённого дизайна под его лекала.</p>
+          <div class="kit-grid">
+            <label class="kit-tile"><input type="checkbox" data-kit checked><span>Джерси<br>с коротким рукавом</span></label>
+            <label class="kit-tile"><input type="checkbox" data-kit><span>Джерси<br>с длинным рукавом</span></label>
+            <label class="kit-tile"><input type="checkbox" data-kit><span>Веложилет</span></label>
+            <label class="kit-tile"><input type="checkbox" data-kit><span>Велошорты</span></label>
+          </div>
+          <button class="button kit-preset" type="button" id="all-kit">Вся велоформа · 34 000 ₽</button>
+          <p id="kit-status" role="status"></p>
+        </fieldset>
+        <fieldset class="option-group identity">
+          <legend>Айдентика и соцсети</legend>
+          <label class="choice"><input type="checkbox" data-price="10000"><span>Айдентика <small>Палитра, шрифты и фирменная графика</small></span><span class="amount"></span></label>
+          <label class="choice"><input type="checkbox" data-price="5000"><span>Стайлгайд <small>Правила использования логотипа и визуального стиля</small></span><span class="amount"></span></label>
+          <label class="choice"><input type="checkbox" data-price="5000"><span>Соцсети <small>Шаблоны для публикаций и сторис</small></span><span class="amount"></span></label>
+        </fieldset>
+        <div class="actions">
+          <button class="button" type="button" id="all">Выбрать всё</button>
+          <button class="button" type="button" id="reset">Только базовый комплект</button>
+        </div>
+      </div>
+      <aside class="summary" aria-labelledby="summary-title">
+        <h2 id="summary-title">Ваш комплект</h2>
+        <output id="total" class="price" aria-live="polite">25 000 ₽</output>
+        <p id="kit-count">1 предмет велоформы · входит в базу</p>
+        <ul id="selected"></ul>
+        <button class="button copy" id="discuss" type="button" data-telegram-username="mari_shevchun">Обсудить комплект ↗</button>
+        <button class="button secondary" id="copy" type="button">Скопировать состав и цену ↗</button>
+        <p id="copy-status" role="status"></p>
+        <textarea id="copy-fallback" aria-label="Текст выбранного предложения" readonly hidden></textarea>
+      </aside>
+    </form>
+    <noscript><p>Включите JavaScript, чтобы выбрать услуги и рассчитать стоимость.</p></noscript>
+  </section>
+  <section class="panel process" aria-labelledby="process-title">
+    <h2 id="process-title">Как строится работа</h2>
+    <ol class="process-steps">
+      <li><h3>Бриф и состав</h3><p>Уточняем задачи клуба, выбираем предметы велоформы и дополнительные услуги, согласуем сроки.</p></li>
+      <li><h3>Визуальное направление</h3><p>Показываю концепцию обновлённого логотипа и то, как она будет работать на велоформе.</p></li>
+      <li><h3>Дизайн и правки</h3><p>Дорабатываю выбранное направление и готовлю дизайн для всех позиций в комплекте.</p></li>
+      <li><h3>Передача файлов</h3><p>Передаю финальный логотип и макеты велоформы. Если выбрали дополнительные услуги, передаю и эти материалы. При необходимости беру на себя коммуникацию с производителем велоформы.</p></li>
+    </ol>
+  </section>
+  <section class="panel selection" aria-labelledby="terms-title">
+    <h2 id="terms-title">Условия оплаты</h2>
+    <p>50% предоплата, 50% после согласования финального дизайна. Два раунда правок включены. Стоимость указана за дизайн, производство формы обсуждается отдельно.</p>
+  </section>
+</main>
+<dialog id="discussion" aria-labelledby="discussion-title">
+  <h2 id="discussion-title">Обсудить комплект</h2>
+  <p>Скопируйте сообщение и отправьте его Марии в вашей переписке.</p>
+  <textarea id="discussion-message" aria-label="Сообщение Марии"></textarea>
+  <p id="discussion-status" role="status"></p>
+  <div class="actions">
+    <button class="button copy" id="copy-discussion" type="button">Скопировать сообщение</button>
+    <form method="dialog"><button class="button">Закрыть</button></form>
+  </div>
+</dialog>
+</body>
+</html>
